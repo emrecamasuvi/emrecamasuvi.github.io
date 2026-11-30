@@ -9,8 +9,10 @@ npm install
 npm run dev      # local preview
 ```
 ```sh
-npm run deploy   # publish (needs a wrangler login for the Cloudflare account)
+npm run deploy   # publish by hand (needs a wrangler login for the Cloudflare account)
 ```
+
+Pushes to `master` deploy automatically through Cloudflare Workers Builds, which is connected to this repository in the Worker's settings. No token is stored in GitHub.
 
 `camasuvi.net/readability/` is a separate Worker, deployed from the [readability-lab](https://github.com/emrecamasuvi/readability-lab) repository.
 
