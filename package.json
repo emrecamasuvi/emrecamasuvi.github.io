@@ -1,11 +1,15 @@
 {
   "name": "emrecamasuvi-website",
   "version": "1.0.0",
-  "description": "Personal website htmlhint config",
+  "description": "Personal website of Emre Çamaşuvi (static files in public/, hosted on Cloudflare Workers)",
   "scripts": {
-    "test": "htmlhint '*.html'"
+    "test": "htmlhint 'public/*.html'",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
   },
   "devDependencies": {
-    "htmlhint": "^1.1.5"
-  }
+    "htmlhint": "^1.1.5",
+    "wrangler": "4.161.0"
+  },
+  "private": true
 }
