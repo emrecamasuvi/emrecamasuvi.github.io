@@ -1,3 +1,17 @@
 # Emre Çamaşuvi Personal Website
 
-This repository contains the source of my personal webpage. It is served through **GitHub Pages** using the custom domain [www.camasuvi.net](https://www.camasuvi.net).
+Source of [camasuvi.net](https://camasuvi.net). The files in `public/` are served as they are by a Cloudflare Worker with static assets (`wrangler.jsonc`), on `camasuvi.net` and `www.camasuvi.net`.
+
+```sh
+npm install
+```
+```sh
+npm run dev      # local preview
+```
+```sh
+npm run deploy   # publish (needs a wrangler login for the Cloudflare account)
+```
+
+`camasuvi.net/readability/` is a separate Worker, deployed from the [readability-lab](https://github.com/emrecamasuvi/readability-lab) repository.
+
+The `CNAME` file is for GitHub Pages only: it makes the old `emrecamasuvi.github.io` address redirect to `www.camasuvi.net`. It is not part of the published site.

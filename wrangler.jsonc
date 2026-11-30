@@ -1,0 +1,20 @@
+// camasuvi.net on Cloudflare Workers static assets: everything in ./public is served as is.
+// The Readability Lab site keeps its own Worker on the routes camasuvi.net/readability(/*);
+// routes run in front of a Custom Domain, so both live on the same host.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "camasuvi-net",
+  "account_id": "68f9cc7f648ffac1fe31c778912e20b9",
+  "compatibility_date": "2026-11-30",
+  "assets": {
+    "directory": "./public",
+    // Unknown paths get public/404.html with status 404.
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "camasuvi.net", "custom_domain": true },
+    { "pattern": "www.camasuvi.net", "custom_domain": true }
+  ],
+  "workers_dev": false,
+  "preview_urls": false
+}
